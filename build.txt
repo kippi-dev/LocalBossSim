@@ -1,0 +1,9 @@
+displayName = Calamity evil - Local Boss Simulation
+author = kippi
+version = 0.5.4
+side = Both
+hideCode = false
+hideResources = false
+includeSource = true
+weakReferences = CalamityMod, InfernumMode
+homepage=https://discord.gg/kNJTx6HPjS

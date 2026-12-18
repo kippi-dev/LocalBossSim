@@ -1,0 +1,14 @@
+Configs: {
+	FixesConfig: {
+		DisplayName: Fixes for other mods
+
+		ModFixes: {
+			Label: Fixes for other mods
+			Tooltip:
+				'''
+				Fixes of other mods' bugs and of their conflicts with local simulations: the Forbidden Archive and Providence arena positions of Infernum are sent to the clients (boss rush teleports, Ceaseless Void), players are teleported to the Underworld before the boss rush Wall of Flesh, the sight line of the Infernum Brimstone Elemental laser points at the target, and the server runs the Exo Mechs fight of Wrath of the Machines from the shared HP (one mech first, the others at 70%, Draedon's lines, the twins as one fight).
+				Off disables all of them.
+				'''
+		}
+	}
+}
